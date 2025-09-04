@@ -1,0 +1,22 @@
+{
+  "time_unit": "days",
+  "risk_horizons_months": [
+    12,
+    36,
+    60
+  ],
+  "design_cols": [
+    "T_ord",
+    "N_ord",
+    "Age",
+    "Grade_ord",
+    "Gender_Male",
+    "Treatment_Other",
+    "Treatment_Radiation",
+    "Treatment_Surgery",
+    "Treatment_Systemic",
+    "Treatment_Unknown",
+    "Smoking_Unknown"
+  ],
+  "scale": 144.3915550882798
+}
